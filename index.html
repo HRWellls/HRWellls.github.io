@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人主页</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="language-switch">
+            <button id="zh-btn" class="lang-btn active">中文</button>
+            <button id="en-btn" class="lang-btn">English</button>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#about" data-zh="关于我" data-en="About Me">关于我</a></li>
+                <li><a href="#experience" data-zh="实习经历" data-en="Experience">实习经历</a></li>
+                <li><a href="#projects" data-zh="项目作品" data-en="Projects">项目作品</a></li>
+                <li><a href="#skills" data-zh="技能展示" data-en="Skills">技能展示</a></li>
+                <li><a href="#contact" data-zh="联系方式" data-en="Contact">联系方式</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="about">
+        <div class="container">
+            <h2 data-zh="关于我" data-en="About Me">关于我</h2>
+            <div class="profile">
+                <img src="1.JPG" alt="个人头像">
+                <div class="bio">
+                    <h3>HRWelllS</h3>
+                    <p data-zh="一个懂一丢丢算法又懂一丢丢开发的准程序员" data-en="A budding programmer with some knowledge of algorithms and development">一个懂一丢丢算法又懂一丢丢开发的准程序员</p>
+                    <p data-zh="但这都只是生活的一小部分，享受世界、享受生命。" data-en="But these are just a small part of life, enjoy the world and life.">但这都只是生活的一小部分，享受世界、享受生命。</p>
+                </div>
+            </div>
+            <div class="education">
+                <h3 data-zh="教育背景" data-en="Education">教育背景</h3>
+                <ul>
+                    <li data-zh="<strong>新加坡国立大学</strong> - 人工智能硕士（2026年8月 - 2028年2月，预计）" data-en="<strong>National University of Singapore</strong> - Master of Computing in Artificial Intelligence (Aug 2026 - Feb 2028, expected)"><strong>新加坡国立大学</strong> - 人工智能硕士（2026年8月 - 2028年2月，预计）</li>
+                    <li data-zh="<strong>浙江大学</strong> - 人工智能学士（2022年9月 - 2026年6月）" data-en="<strong>Zhejiang University</strong> - Bachelor of Artificial Intelligence (Sep 2022 - Jun 2026)"><strong>浙江大学</strong> - 人工智能学士（2022年9月 - 2026年6月）</li>
+                </ul>
+            </div>
+            <div class="hobbies">
+                <h3 data-zh="个人爱好" data-en="Hobbies">个人爱好</h3>
+                <ul>
+                    <li data-zh="健身划水用户 卧推110KG 跑游攀篮台全面发展" data-en="Fitness enthusiast, bench press 110KG, all-round development in running, swimming, climbing, basketball and table tennis">健身划水用户 卧推110KG 跑游攀篮台全面发展</li>
+                    <li data-zh="旅行狂热粉丝 遍游中国 下一步环游世界" data-en="Travel enthusiast, traveled all over China, next step is to travel around the world">旅行狂热粉丝 遍游中国 下一步环游世界</li>
+                    <li data-zh="音乐与电影 Eminem & TomHardy & Marvel & PeakyBlinders " data-en="Music and movies: Eminem & Tom Hardy & Marvel & Peaky Blinders">音乐与电影 Eminem & TomHardy & Marvel & PeakyBlinders </li>
+                    <li data-zh="股票&基金韭菜 持续学习中" data-en="Stock and fund investor, continuous learning">股票&基金韭菜 持续学习中</li>
+                </ul>
+            </div>
+            <div class="awards">
+                <h3 data-zh="获奖情况" data-en="Awards">获奖情况</h3>
+                <ul>
+                    <li data-zh="浙江大学三等奖学金" data-en="Third Prize Scholarship of Zhejiang University">浙江大学三等奖学金</li>
+                    <li data-zh="全国大学生数学竞赛一等奖" data-en="First Prize in National College Student Mathematics Competition">全国大学生数学竞赛一等奖</li>
+                    <li data-zh="美国大学生数学建模竞赛H奖" data-en="H Honorable Mention in Interdisciplinary Contest In Modeling">美国大学生数学建模竞赛H奖</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience">
+        <div class="container">
+            <h2 data-zh="实习经历" data-en="Experience">实习经历</h2>
+            <div class="experience-content">
+                <div class="experience-item">
+                    <img src="2.jpg" alt="华为实习">
+                    <div class="content">
+                        <h3 data-zh="华为有限公司" data-en="Huawei Technologies Co., Ltd.">华为有限公司</h3>
+                        <p data-zh="算法工程师 | 2025年6月 - 10月" data-en="Algorithm Engineer | Jun 2025 - Oct 2025">算法工程师 | 2025年6月 - 10月</p>
+                        <ul>
+                            <li data-zh="投机采样算法优化，改进Draft模型架构实现token级预测置信度评估" data-en="Optimized speculative sampling algorithm, improved Draft model architecture to implement token-level prediction confidence evaluation">投机采样算法优化，改进Draft模型架构实现token级预测置信度评估</li>
+                            <li data-zh="研发MCP智能体框架，基于Qwen3实现可扩展工具调用系统" data-en="Developed MCP agent framework, implemented scalable tool calling system based on Qwen3">研发MCP智能体框架，基于Qwen3实现可扩展工具调用系统</li>
+                            <li data-zh="文生工作流项目落地过程的开发与维护，负责提示词工程和基于Java的流程框架搭建" data-en="Development and maintenance of text-to-workflow project implementation, responsible for prompt engineering and Java-based process framework construction">文生工作流项目落地过程的开发与维护，负责提示词工程和基于Java的流程框架搭建</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="experience-item">
+                    <img src="3.png" alt="不鸣科技实习">
+                    <div class="content">
+                        <h3 data-zh="不鸣科技" data-en="Buming Technology">不鸣科技</h3>
+                        <p data-zh="游戏开发工程师 | 2025年3月 - 6月" data-en="Game Development Engineer | Mar 2025 - Jun 2025">游戏开发工程师 | 2025年3月 - 6月</p>
+                        <ul>
+                            <li data-zh="参与战术动作网游《战意》的版本迭代开发" data-en="Participated in version iteration development of tactical action online game 'Conqueror's Blade'">参与战术动作网游《战意》的版本迭代开发</li>
+                            <li data-zh="负责线上版本bug修复和性能优化" data-en="Responsible for online version bug fixes and performance optimization">负责线上版本bug修复和性能优化</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h2 data-zh="项目作品" data-en="Projects">项目作品</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=image%20captioning%20ai%20system%20dark%20theme&image_size=landscape_16_9" alt="项目1">
+                    <h3 data-zh="图像自动化标注与LoRA微调系统" data-en="Image Automatic Annotation and LoRA Fine-tuning System">图像自动化标注与LoRA微调系统</h3>
+                    <p data-zh="设计并实现端到端的图像Caption自动生成与筛选系统，利用GPT-4o Vision API实现高精细度图像描述，引入CLIP模型进行语义相似度评分，适配FLUX.1模型训练流。" data-en="Designed and implemented an end-to-end image caption automatic generation and filtering system, using GPT-4o Vision API for high-precision image description, introducing CLIP model for semantic similarity scoring, and adapting to FLUX.1 model training flow.">设计并实现端到端的图像Caption自动生成与筛选系统，利用GPT-4o Vision API实现高精细度图像描述，引入CLIP模型进行语义相似度评分，适配FLUX.1模型训练流。</p>
+                </div>
+                <div class="project-card">
+                    <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=music%20rhythm%20game%20dark%20theme&image_size=landscape_16_9" alt="项目4">
+                    <h3 data-zh="基于MVVM框架的音乐游戏开发" data-en="Music Game Development Based on MVVM Framework">基于MVVM框架的音乐游戏开发</h3>
+                    <p data-zh="采用C++与Qt框架实现客户端逻辑，完成UI交互与音频同步功能，支持多难度关卡和分数排行榜。" data-en="Implemented client logic using C++ and Qt framework, completed UI interaction and audio synchronization functions, and supported multi-difficulty levels and score leaderboards.">采用C++与Qt框架实现客户端逻辑，完成UI交互与音频同步功能，支持多难度关卡和分数排行榜。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="container">
+            <h2 data-zh="技能展示" data-en="Skills">技能展示</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3 data-zh="编程语言" data-en="Programming Languages">编程语言</h3>
+                    <ul>
+                        <li>Python</li>
+                        <li>C++</li>
+                        <li>Java</li>
+                        <li>C</li>
+                        <li>SQL</li>
+                    </ul>
+                </div>
+                <div class="skill-card">
+                    <h3 data-zh="工具与框架" data-en="Tools & Frameworks">工具与框架</h3>
+                    <ul>
+                        <li>PyTorch</li>
+                        <li>GPT-4o Vision</li>
+                        <li>CLIP模型</li>
+                        <li>FLUX.1</li>
+                        <li>Git</li>
+                        <li>Qt框架</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2 data-zh="联系方式" data-en="Contact">联系方式</h2>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <h3 data-zh="邮箱" data-en="Email">邮箱</h3>
+                    <p><a href="mailto:wmkwmk2022@outlook.com">wmkwmk2022@outlook.com</a></p>
+                </div>
+                <div class="contact-item">
+                    <h3 data-zh="社交媒体" data-en="Social Media">社交媒体</h3>
+                    <ul class="social-links">
+                        <li><a href="https://github.com/HRWellls">GitHub</a></li>
+                    </ul>
+                    <ul class="social-links">
+                        <li data-zh="抖音" data-en="TikTok" id="douyin-link">抖音</li>
+                    </ul>
+                    <div id="douyin-image" class="image-modal">
+                        <span class="close">&times;</span>
+                        <img src="4.JPG" alt="抖音图片">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p data-zh="&copy; 2024 个人主页. 保留所有权利." data-en="&copy; 2024 Personal Homepage. All rights reserved.">&copy; 2024 个人主页. 保留所有权利.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
